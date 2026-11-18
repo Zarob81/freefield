@@ -8,6 +8,7 @@ PHP 8.2+ and MySQL/MariaDB backend for the Vercel hosted studio. The Zekron API 
 - MySQL 8 or MariaDB 10.6+
 - HTTPS on the API domain
 - A Zekron API key with an available balance
+- PHP upload limits set to `upload_max_filesize=25M` and `post_max_size=27M` for media uploads
 
 ## Install
 
